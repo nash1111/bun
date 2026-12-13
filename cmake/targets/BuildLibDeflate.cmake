@@ -4,7 +4,7 @@ register_repository(
   REPOSITORY
     ebiggers/libdeflate
   COMMIT
-    733848901289eca058804ca0737f8796875204c8
+    1b173899f58f311f982b7588b8112f15b55cefed
 )
 
 register_cmake_command(
